@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body { background: #ffffff; color: #16294F; font-family: var(--font-body); }
+* { scroll-behavior: smooth; }
+::selection { background: #F5A623; color: #0B1E3D; }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #F5F7FA; }
+::-webkit-scrollbar-thumb { background: #C9D2E0; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #F5A623; }
+
+@layer utilities {
+  .glass { background: rgba(255,255,255,0.10); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.18); }
+  .glass-dark { background: rgba(11,30,61,0.72); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,0.08); }
+  .text-gradient { background: linear-gradient(100deg,#F5A623 0%,#FBC24C 45%,#2F6FE4 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+:focus-visible { outline: 2px solid #F5A623; outline-offset: 3px; border-radius: 4px; }
+
+@layer utilities {
+  .bg-size-200 { background-size: 200% 200%; }
+  .card-tilt { transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease; transform-style: preserve-3d; }
+  .card-tilt:hover { transform: translateY(-10px) scale(1.035) rotate(-0.4deg); }
+}
