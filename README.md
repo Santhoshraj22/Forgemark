@@ -5,44 +5,22 @@ TypeScript, Tailwind CSS, and Framer Motion.
 
 ## Getting Started
 
-```bash
+
 npm install
 npm run dev
-```
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Build
 
-```bash
 npm run build
 npm start
-```
 
-## Pages
 
-| Route | Description |
-|---|---|
-| `/` | Home — hero, categories, toolkit, projects, professionals, process, stats, blog, testimonials, CTA |
-| `/how-it-works` | Full process breakdown + FAQ |
-| `/projects` | Browse all live projects with category filters |
-| `/blogs` | Blog index |
-| `/blogs/[slug]` | Individual article |
-| `/ask-community` | Community Q&A |
-| `/post-a-project` | Working project submission form with budget slider |
-| `/send-proposals` | Trader-facing signup + pricing tiers |
-| `/apply-internship` | Careers / internship listings |
-
-## Structure
-
-```
 app/            Routes, layout, global styles
 components/     Section components (Hero, Categories, Toolkit, Blog, ...)
 components/ui/  Reusable primitives (ScrollReveal, SectionHeading, PageHeader, AnimatedCounter, ScrollProgress)
 lib/            Mock data (categories, projects, professionals, testimonials, blog posts) + utils
-```
 
-## Design notes
 
 - Palette, shadows, and keyframes are defined in `tailwind.config.ts`
   (navy / amber / blue tokens).
